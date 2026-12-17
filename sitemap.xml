@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://tidgo.co.uk/</loc></url>
+  <url><loc>https://tidgo.co.uk/pl/</loc></url>
+  <url><loc>https://tidgo.co.uk/ro/</loc></url>
+  <url><loc>https://tidgo.co.uk/lt/</loc></url>
   <url><loc>https://tidgo.co.uk/accountant/</loc></url>
   <url><loc>https://tidgo.co.uk/accountant-demo/</loc></url>
   <url><loc>https://tidgo.co.uk/app/</loc></url>
