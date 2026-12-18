@@ -75,7 +75,7 @@ const MARKETING_COPY = {
   },
   pl: {
     navHow: "Jak to działa", navWho: "Dla kogo?", navStory: "Nasza historia", navIntake: "Jak dodawać dokumenty", navFindAccountant: "Znajdź księgowego", navAccountantPack: "Dla księgowych", navPricing: "Start i ceny", navFaq: "FAQ", navMtd: "Baza wiedzy MTD", navContact: "Kontakt",
-    navHowShort: "Jak działa", navWhoShort: "Dla kogo", navStoryShort: "Historia", navIntakeShort: "Dokumenty", navFindAccountantShort: "Znajdź księgowego", navAccountantPackShort: "Księgowi", navPricingShort: "Cennik", navFaqShort: "FAQ", navMtdShort: "Baza MTD", navContactShort: "Kontakt",
+    navHowShort: "Jak działa", navWhoShort: "Dla kogo", navStoryShort: "Historia", navIntakeShort: "Jak dodać", navFindAccountantShort: "Znajdź księgowego", navAccountantPackShort: "Księgowi", navPricingShort: "Cennik", navFaqShort: "FAQ", navMtdShort: "Baza MTD", navContactShort: "Kontakt",
     heroEyebrow: "Paragony wchodzą. Porządek wychodzi.", heroTitle: "Jedno proste miejsce na paragony.", heroText: "Dla self-employed, którzy chcą mieć rekordy w porządku, i dla księgowych, którzy nie chcą gonitwy za reklamówką paragonów.",
     stepSnap: "Zrób zdjęcie", stepTidy: "Trzymaj porządek", stepPack: "Wyślij czystą paczkę",
     trustSimple: "Bez skomplikowanej rejestracji. Tylko logowanie emailem.",
@@ -103,7 +103,7 @@ const MARKETING_COPY = {
 MARKETING_COPY.ro = { ...MARKETING_COPY.en,
   navHow: "Cum functioneaza", navWho: "Pentru cine?", navStory: "Povestea noastra", navFindAccountant: "Gaseste un contabil", navPricing: "Lansare si pret", navFaq: "FAQ", navMtd: "Baza de cunostinte MTD", navContact: "Contact",
   navIntake: "Cum adaugi documente", navAccountantPack: "Arata contabilului",
-  navHowShort: "Cum merge", navWhoShort: "Pentru cine", navStoryShort: "Povestea", navIntakeShort: "Documente", navFindAccountantShort: "Gaseste contabil", navAccountantPackShort: "Contabili", navPricingShort: "Preturi", navFaqShort: "FAQ", navMtdShort: "Ghiduri MTD", navContactShort: "Contact",
+  navHowShort: "Cum merge", navWhoShort: "Pentru cine", navStoryShort: "Povestea", navIntakeShort: "Cum adaugi", navFindAccountantShort: "Găsește contabil", navAccountantPackShort: "Contabili", navPricingShort: "Prețuri", navFaqShort: "FAQ", navMtdShort: "Ghiduri MTD", navContactShort: "Contact",
   heroEyebrow: "Bonuri inauntru. Evidente ordonate afara.", heroTitle: "Un loc simplu pentru bonuri.", heroText: "Trimite bonul prin WhatsApp. TidGo tine bonurile, dovezile de venit si evidentele MTD ordonate pentru self-employed, CIS workers, landlords si contabili.",
   stepSnap: "Fotografiaza bonuri", stepTidy: "Tine evidenta ordonata", stepPack: "Trimite pachetul curat",
   trustSimple: "Fara inregistrare complicata. Doar login cu email.",
@@ -130,7 +130,7 @@ MARKETING_COPY.ro = { ...MARKETING_COPY.en,
 MARKETING_COPY.lt = { ...MARKETING_COPY.en,
   navHow: "Kaip veikia", navWho: "Kam skirta?", navStory: "Kūrėjo istorija", navFindAccountant: "Rasti buhalterį", navPricing: "Startas ir kaina", navFaq: "DUK", navMtd: "MTD žinių bazė", navContact: "Kontaktai",
   navIntake: "Kaip prideti dokumentus", navAccountantPack: "Parodyti buhalteriui",
-  navHowShort: "Kaip veikia", navWhoShort: "Kam skirta", navStoryShort: "Istorija", navIntakeShort: "Dokumentai", navFindAccountantShort: "Rasti buhalterį", navAccountantPackShort: "Buhalteriams", navPricingShort: "Kainos", navFaqShort: "DUK", navMtdShort: "MTD gidai", navContactShort: "Kontaktai",
+  navHowShort: "Kaip veikia", navWhoShort: "Kam skirta", navStoryShort: "Istorija", navIntakeShort: "Kaip įkelti", navFindAccountantShort: "Rasti buhalterį", navAccountantPackShort: "Biurams", navPricingShort: "Kainos", navFaqShort: "DUK", navMtdShort: "MTD gidai", navContactShort: "Kontaktai",
   heroEyebrow: "Kvitai vidun. Tvarkingi irasai lauk.", heroTitle: "Viena paprasta vieta kvitams.", heroText: "Nufotografuok kvita per WhatsApp. TidGo tvarko kvitus, pajamu irodymus ir MTD irasus self-employed, CIS darbuotojams, landlords ir buhalteriams.",
   stepSnap: "Nufotografuok kvita", stepTidy: "Laikyk irasus tvarkingai", stepPack: "Issiusk tvarkinga paketa",
   trustSimple: "Jokios sudetingos registracijos. Tik prisijungimas el. pastu.",
@@ -482,7 +482,9 @@ Object.assign(MARKETING_COPY.en, {
   trustEarly: "No accounting software to learn.",
   whatsNewTitle: "What's new in TidGo",
   whatsNewBadge: "New",
-  whatsNewIntake: "WhatsApp receipt intake is now live: send receipt photos to TidGo without opening the app. Email intake is available too.",
+  whatsNewIntake: "WhatsApp receipt intake is live. Send photos to TidGo without opening the app, or forward them by email.",
+  founderLine: "Built for us by one of us. TidGo speaks your language.",
+  trialLabel: "14 days free",
   whatsNewMtd: "TidGo helps keep digital records ready for your accountant's quarterly MTD workflow. TidGo does not submit to HMRC yet.",
   whatsNewCta: "See more after you sign in.",
   cisTitle: "Built for CIS paperwork too",
@@ -535,7 +537,9 @@ Object.assign(MARKETING_COPY.pl, {
   trustEarly: "Bez nauki programu księgowego.",
   whatsNewTitle: "Co nowego w TidGo",
   whatsNewBadge: "Nowe",
-  whatsNewIntake: "WhatsApp receipt intake już działa: wysyłaj zdjęcia paragonów do TidGo bez otwierania aplikacji. Email intake też jest dostępny.",
+  whatsNewIntake: "Możesz już wysyłać zdjęcia paragonów przez WhatsApp bez otwierania TidGo. Przyjmujemy je też e-mailem.",
+  founderLine: "Stworzona dla nas przez jednego z nas. Mówi w Twoim języku.",
+  trialLabel: "14 dni za darmo",
   whatsNewMtd: "TidGo pomaga trzymać cyfrowe rekordy gotowe do kwartalnego workflow MTD u księgowego. TidGo jeszcze nie wysyła danych do HMRC.",
   whatsNewCta: "Zobacz więcej po zalogowaniu.",
   cisTitle: "Także pod dokumenty CIS",
@@ -590,7 +594,9 @@ Object.assign(MARKETING_COPY.ro, {
   trustEarly: "Fara software contabil de invatat.",
   whatsNewTitle: "Ce este nou in TidGo",
   whatsNewBadge: "Nou",
-  whatsNewIntake: "WhatsApp receipt intake este live: trimite poze cu bonuri catre TidGo fara sa deschizi aplicatia. Email intake este disponibil si el.",
+  whatsNewIntake: "Acum poți trimite poze cu bonuri prin WhatsApp fără să deschizi TidGo. Le poți trimite și prin e-mail.",
+  founderLine: "Creată pentru noi de unul dintre noi. TidGo vorbește limba ta.",
+  trialLabel: "14 zile gratuit",
   whatsNewMtd: "TidGo te ajuta sa pastrezi evidente digitale pregatite pentru workflow-ul trimestrial MTD al contabilului. TidGo nu trimite inca la HMRC.",
   whatsNewCta: "Vezi mai multe dupa autentificare.",
   cisTitle: "Construit si pentru documente CIS",
@@ -651,7 +657,9 @@ Object.assign(MARKETING_COPY.lt, {
   trustEarly: "Nereikia mokytis buhalterines sistemos.",
   whatsNewTitle: "Kas naujo TidGo",
   whatsNewBadge: "Nauja",
-  whatsNewIntake: "WhatsApp receipt intake jau veikia: siuskite kvitu nuotraukas i TidGo neatidarydami programeles. Email intake taip pat prieinamas.",
+  whatsNewIntake: "Dabar kvitų nuotraukas galite siųsti per „WhatsApp“ neatidarę „TidGo“ arba persiųsti el. paštu.",
+  founderLine: "Mums sukūrė vienas iš mūsų. „TidGo“ kalba jūsų kalba.",
+  trialLabel: "14 dienų nemokamai",
   whatsNewMtd: "TidGo padeda laikyti skaitmeninius irasus paruostus buhalterio ketvirtiniam MTD workflow. TidGo dar neteikia deklaraciju HMRC.",
   whatsNewCta: "Daugiau pamatysite prisijunge.",
   cisTitle: "Tinka ir CIS dokumentams",
@@ -3549,7 +3557,14 @@ const INCOME_SOURCE_KEYS = ["self_employed", "cis", "landlord", "paye_side", "ot
 
 function marketingLanguageFromPath() {
   // A translated page must not inherit a different language from a past visit.
-  if (document.querySelector('link[hreflang="en"]')) return document.documentElement.lang;
+  if (document.querySelector('link[hreflang="en"]')) {
+    const language = document.documentElement.lang;
+    // Shared URLs such as /how-it-works/ use the last public page's language.
+    if (read("tg_marketing_language", "en") !== language) {
+      try { write("tg_marketing_language", language); } catch { /* Storage may be disabled. */ }
+    }
+    return language;
+  }
   if (document.querySelector("article[data-mtd-guide]")) return "en";
   const first = location.pathname.split("/").filter(Boolean)[0];
   return MARKETING_LANGUAGES[first] ? first : "";
@@ -6535,7 +6550,11 @@ function scrollToPublicHash() {
   });
 }
 
+let stopLandingMotion;
+
 function shell(content) {
+  stopLandingMotion?.();
+  stopLandingMotion = null;
   const accountantMode = state.screen === "accountantLanding" || state.screen === "accountantDemoClient";
   const landingMode = ["landing", "marketingPage", "appDemo", "accountantDemo"].includes(state.screen);
   const desktopAppMode = Boolean(state.user) && !accountantMode && !landingMode && !["legalConsent", "privacy", "terms"].includes(state.screen);
@@ -6551,6 +6570,11 @@ function shell(content) {
   app.innerHTML = `<main class="shell screen-${state.screen} ${desktopAppMode ? "desktop-app-shell" : ""} ${accountantMode ? "accountant-shell" : ""} ${accountantDesktopMode ? "accountant-desktop-shell" : ""} ${landingMode ? "landing-shell" : ""}${motionClass}">${shellContent}</main><section id="printRoot" class="print-root"></section>${imageViewerOverlay()}`;
   if (landingMode) {
     document.documentElement.lang = state.marketingLanguage;
+    const flow = app.querySelector("[data-flow]");
+    if (flow) {
+      bindReceiptFlow(flow);
+      stopLandingMotion = setupLandingMotion(app);
+    }
     for (const link of app.querySelectorAll('a[href^="/"]')) {
       if (link.origin !== location.origin || /\.[a-z0-9]+$/i.test(link.pathname)) continue;
       link.setAttribute("href", marketingHref(link.pathname) + link.search + link.hash);
@@ -7247,24 +7271,28 @@ function landing() {
       <div class="landing-layout">
         <div class="landing-main">
           <div class="landing-hero">
-            <span class="eyebrow">${mk("heroEyebrow")}</span>
+            <div class="landing-kicker">
+              <span class="eyebrow">${mk("heroEyebrow")}</span>
+              <a href="/launch-pricing/">${mk("trialLabel")}</a>
+            </div>
             <h1>${mk("heroTitle")}</h1>
             <p>${mk("heroText")}</p>
+            <a class="landing-founder" href="/our-story/">${mk("founderLine")} <span aria-hidden="true">&rarr;</span></a>
           </div>
           <div class="landing-mobile-quick-actions" aria-label="Quick TidGo links">
             <a class="primary landing-link" href="/app/">${mk("openApp")}</a>
             <a class="secondary landing-link" href="${accountantUrl}">${mk("openPortal")}</a>
           </div>
           <section class="landing-news" aria-label="${escapeAttr(mk("whatsNewTitle"))}">
-            <span class="new-badge"><span class="new-flame" aria-hidden="true">&#128293;</span>${mk("whatsNewBadge")}</span>
+            <span class="new-badge">${mk("whatsNewBadge")}</span>
             <div>
               <strong>${mk("whatsNewTitle")}</strong>
-              <span class="landing-news-line landing-news-intake">${mk("whatsNewIntake")}</span>
+              <span class="landing-news-line landing-news-intake"><i aria-hidden="true"></i>${mk("whatsNewIntake")}</span>
               <span class="landing-news-line landing-news-mtd">${mk("whatsNewMtd")}</span>
               <small>${mk("whatsNewCta")}</small>
             </div>
           </section>
-          ${landingRealLifeSection()}
+          ${receiptFlow()}
           ${youtubeVideosSection()}
           ${earlyAccessBanner()}
           <section class="landing-trust-strip" aria-label="TidGo basics">
@@ -7293,7 +7321,10 @@ function landing() {
             <span>${mk("stepPack")}</span>
           </section>
           <section class="landing-showcase">
-            <img src="/assets/demo/landing-receipts-banner.png" alt="Receipts in, tidy records out with TidGo">
+            <figure class="receipt-banner" data-depth>
+              <img src="/assets/demo/landing-receipts-banner.png" loading="lazy" decoding="async" alt="">
+              <i aria-hidden="true"></i><i aria-hidden="true"></i>
+            </figure>
             <div>
               <strong>${mk("howTitle")}</strong>
               <span>${mk("howText")}</span>
@@ -7384,69 +7415,154 @@ function youtubeVideosSection() {
   `;
 }
 
-function landingRealLifeSection() {
+function receiptFlow() {
   const copy = {
     en: {
-      eyebrow: "Real-life records",
-      title: "From photo mess to accountant-ready records.",
-      text: "TidGo is built for the bit before the accountant: catch the receipt when it happens, keep the proof with the record, and stop rebuilding the year from memory.",
+      title: "From a receipt to your accountant.",
       steps: [
-        ["Snap", "Receipt in the van, tool shop or lunch queue. Take the photo before it disappears."],
-        ["Tidy", "TidGo keeps the date, amount, category and proof together in one place."],
-        ["Send", "When your accountant asks, you export a cleaner PDF or CSV pack instead of a photo dump."]
+        ["Receipt photo", "Snap the receipt before it disappears into the van."],
+        ["WhatsApp", "Send the photo to TidGo on WhatsApp, then check the amount, date and category in TidGo."],
+        ["PDF / CSV", "Share the PDF summary with your accountant or export a CSV for their spreadsheet."]
       ]
     },
     pl: {
-      eyebrow: "Prawdziwe rekordy",
-      title: "Od ba\u0142aganu ze zdj\u0119ciami do paczki dla ksi\u0119gowego.",
-      text: "TidGo jest zrobione do etapu przed ksi\u0119gowym: z\u0142ap paragon od razu, trzymaj dow\u00f3d razem z wpisem i nie odtwarzaj ca\u0142ego roku z pami\u0119ci.",
+      title: "Od paragonu do paczki dla księgowego.",
       steps: [
-        ["Zdj\u0119cie", "Paragon w vanie, sklepie z narz\u0119dziami albo kolejce po jedzenie. Zr\u00f3b fotk\u0119 zanim zniknie."],
-        ["Porz\u0105dek", "TidGo trzyma dat\u0119, kwot\u0119, kategori\u0119 i dow\u00f3d w jednym miejscu."],
-        ["Paczka", "Gdy ksi\u0119gowy zapyta, wysy\u0142asz czystszy PDF albo CSV zamiast zrzutu losowych zdj\u0119\u0107."]
+        ["Zdjęcie", "Zrób zdjęcie paragonu, zanim zniknie w schowku auta."],
+        ["WhatsApp", "Wyślij zdjęcie do TidGo przez WhatsApp. W TidGo sprawdź kwotę, datę i kategorię."],
+        ["PDF / CSV", "Udostępnij księgowemu podsumowanie w PDF albo wyeksportuj CSV do arkusza."]
       ]
     },
     ro: {
-      eyebrow: "Evidente reale",
-      title: "De la poze imprastiate la evidente gata pentru contabil.",
-      text: "TidGo este facut pentru partea de dinaintea contabilului: prinzi bonul cand apare, pastrezi dovada langa inregistrare si nu refaci anul din memorie.",
+      title: "De la bon la un raport pentru contabil.",
       steps: [
-        ["Poza", "Bon in duba, magazin de scule sau la pranz. Fa poza inainte sa dispara."],
-        ["Ordine", "TidGo tine data, suma, categoria si dovada impreuna."],
-        ["Pachet", "Cand contabilul cere, exporti un PDF sau CSV curat, nu o gramada de poze."]
+        ["Poză", "Fă o poză bonului înainte să se piardă prin mașină."],
+        ["WhatsApp", "Trimite poza către TidGo prin WhatsApp, apoi verifică suma, data și categoria în TidGo."],
+        ["PDF / CSV", "Trimite contabilului rezumatul în PDF sau exportă un fișier CSV pentru foaia de calcul."]
       ]
     },
     lt: {
-      eyebrow: "Tikri irasai",
-      title: "Nuo nuotrauku chaoso iki buhalteriui paruostu irasu.",
-      text: "TidGo sukurta tam etapui pries buhalteri: pagauk kvita kai jis atsiranda, laikyk irodyma prie iraso ir nereikes metu atkurti is atminties.",
+      title: "Nuo kvito iki suvestinės buhalteriui.",
       steps: [
-        ["Nuotrauka", "Kvitas furgone, irankiu parduotuveje ar pietu eileje. Nufotografuok kol nedingo."],
-        ["Tvarka", "TidGo laiko data, suma, kategorija ir irodyma vienoje vietoje."],
-        ["Paketas", "Kai buhalteris papraso, eksportuoji tvarkingesni PDF arba CSV, ne atsitiktiniu nuotrauku kruva."]
+        ["Nuotrauka", "Nufotografuokite kvitą, kol jis nepasimetė automobilyje."],
+        ["WhatsApp", "Siųskite nuotrauką į „TidGo“ per „WhatsApp“. Programėlėje patikrinkite sumą, datą ir kategoriją."],
+        ["PDF / CSV", "Pasidalykite PDF suvestine su buhalteriu arba eksportuokite CSV failą skaičiuoklei."]
       ]
     }
   };
   const c = copy[state.marketingLanguage] || copy.en;
+  const amount = "&pound;24.50";
+  const scenes = [
+    `<i class="flow-slip"><b>${amount}</b></i>`,
+    `<i class="flow-phone"><b>TidGo</b><i class="flow-chat">${amount}</i></i>`,
+    `<i class="flow-pack"><i>PDF</i><i>CSV</i><b>${amount}</b></i>`
+  ];
   return `
-          <section class="landing-life-strip" aria-label="${escapeAttr(c.title)}">
-            <div class="landing-section-heading">
-              <span>${escapeHtml(c.eyebrow)}</span>
-              <strong>${escapeHtml(c.title)}</strong>
-              <p>${escapeHtml(c.text)}</p>
-            </div>
-            <div class="landing-life-grid">
-              ${c.steps.map(([title, text], index) => `
-                <article class="landing-life-card life-step-${index + 1}">
-                  <span class="life-step-icon" aria-hidden="true"></span>
-                  <strong>${escapeHtml(title)}</strong>
-                  <span>${escapeHtml(text)}</span>
-                </article>
-              `).join("")}
-            </div>
-          </section>
+    <section class="landing-life-strip" data-flow="0" aria-label="${escapeAttr(c.title)}">
+      <h2>${escapeHtml(c.title)}</h2>
+      <div class="landing-life-grid" data-depth>
+        <i class="flow-transfer" aria-hidden="true"></i>
+        ${c.steps.map(([label], i) => `
+          <button type="button" class="flow-step" aria-pressed="${i === 0}" aria-controls="flow-detail">
+            <span class="flow-art" aria-hidden="true">${scenes[i]}</span>
+            <span class="flow-label">${escapeHtml(label)}</span>
+          </button>`).join("")}
+      </div>
+      <div id="flow-detail" aria-live="polite" aria-atomic="true">
+        ${c.steps.map(([, detail], i) => `<span ${i ? "hidden" : ""}>${escapeHtml(detail)}</span>`).join("")}
+      </div>
+    </section>
   `;
 }
+
+function bindReceiptFlow(flow) {
+  const buttons = [...flow.querySelectorAll(".flow-step")];
+  const details = flow.querySelector("#flow-detail").children;
+  function select(index) {
+    flow.dataset.flow = index;
+    buttons.forEach((button, i) => {
+      button.setAttribute("aria-pressed", String(index === i));
+      details[i].hidden = index !== i;
+    });
+  }
+  buttons.forEach((button, i) => {
+    button.addEventListener("click", () => select(i));
+    button.addEventListener("keydown", event => {
+      if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+      event.preventDefault();
+      const next = (i + (event.key === "ArrowRight" ? 1 : -1) + buttons.length) % buttons.length;
+      buttons[next].focus();
+      select(next);
+    });
+  });
+}
+function setupLandingMotion(root) {
+  if (!("IntersectionObserver" in window)) return;
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const scenes = root.querySelectorAll("[data-depth]");
+  const visible = new Set();
+  const controller = new AbortController();
+  const { signal } = controller;
+  let frame = 0;
+  let pointer;
+
+  // Read geometry once per active scene, before writing any transforms.
+  function paint() {
+    frame = 0;
+    const updates = [];
+    for (const scene of visible) {
+      const box = scene.getBoundingClientRect();
+      const scroll = 1 - 2 * (box.top + box.height) / (innerHeight + box.height);
+      const hovered = pointer?.scene === scene && pointer.y >= box.top && pointer.y <= box.bottom;
+      const x = hovered ? (pointer.x - box.left) / box.width - 0.5 : 0;
+      const y = hovered ? (pointer.y - box.top) / box.height - 0.5 : 0;
+      updates.push({ scene, x, y: y + scroll });
+    }
+    for (const { scene, x, y } of updates) {
+      scene.style.setProperty("--depth-x", (x * 10).toFixed(2) + "px");
+      scene.style.setProperty("--depth-y", (y * 6).toFixed(2) + "px");
+      scene.style.setProperty("--tilt", (x * 5).toFixed(2) + "deg");
+    }
+  }
+  function schedule() {
+    if (!reduced.matches && visible.size && !frame) frame = requestAnimationFrame(paint);
+  }
+  const observer = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (target.hasAttribute("data-depth")) {
+        if (isIntersecting) visible.add(target);
+        else visible.delete(target);
+      } else if (isIntersecting) {
+        observer.unobserve(target);
+        if (!reduced.matches) target.classList.add("landing-reveal");
+      }
+    }
+    schedule();
+  });
+  root.querySelectorAll(".landing-main > section, .marketing-page-card > [data-flow]").forEach(section => {
+    if (section.getBoundingClientRect().top >= innerHeight) observer.observe(section);
+  });
+  for (const scene of scenes) {
+    observer.observe(scene);
+    scene.addEventListener("pointermove", event => {
+      if (event.pointerType === "touch" || reduced.matches) return;
+      pointer = { scene, x: event.clientX, y: event.clientY };
+      schedule();
+    }, { signal });
+    scene.addEventListener("pointerleave", () => {
+      pointer = null;
+      schedule();
+    }, { signal });
+  }
+  window.addEventListener("scroll", schedule, { passive: true, signal });
+  window.addEventListener("resize", schedule, { signal });
+  return () => {
+    controller.abort();
+    observer.disconnect();
+    cancelAnimationFrame(frame);
+  };
+}
+
 function earlyAccessBanner() {
   const copy = EARLY_ACCESS_BANNER_COPY[state.marketingLanguage] || EARLY_ACCESS_BANNER_COPY.en;
   return `
@@ -7656,12 +7772,7 @@ function marketingPage() {
       active: "how",
       eyebrow: mk("navHow"),
       title: mk("howTitle"),
-      text: mk("howText"),
-      cards: [
-        [mk("stepSnap"), mk("demoReceiptText")],
-        [mk("stepTidy"), mk("demoDetailsText")],
-        [mk("stepPack"), mk("demoSummaryText")]
-      ]
+      text: mk("howText")
     },
     who: {
       active: "who",
@@ -7820,14 +7931,14 @@ function marketingPage() {
           <span class="eyebrow">${page.eyebrow}</span>
           <h1>${page.title}</h1>
           <p>${page.text}</p>
-          <div class="marketing-card-grid">
+          ${slug === "how" ? receiptFlow() : `<div class="marketing-card-grid">
             ${page.cards.map(([title, text]) => `
               <article>
                 <strong>${title}</strong>
                 <span>${text}</span>
               </article>
             `).join("")}
-          </div>
+          </div>`}
           ${pageCta()}
         </section>
       `;

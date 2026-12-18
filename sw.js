@@ -1,4 +1,4 @@
-const CACHE = "tidgo-pwa-v240";
+const CACHE = "tidgo-pwa-v241";
 const ASSETS = [
   "./",
   "./index.html",
